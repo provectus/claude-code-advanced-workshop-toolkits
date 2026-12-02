@@ -13,7 +13,7 @@
       "name": "corporate-toolkit",
       "source": "./plugins/corporate-toolkit",
       "description": "Team-wide standards: standup command, PR description skill, security reviewer agent, and a hook that protects .env files.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Claude Code Advanced Workshop"
       },

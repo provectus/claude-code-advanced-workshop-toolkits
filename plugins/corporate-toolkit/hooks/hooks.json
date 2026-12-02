@@ -2,11 +2,12 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "Edit|Write|MultiEdit",
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit|Bash",
         "hooks": [
           {
             "type": "command",
-            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/protect-env.sh\""
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/protect-env.mjs\"",
+            "timeout": 10
           }
         ]
       }
